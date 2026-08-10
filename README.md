@@ -1,8 +1,18 @@
 Objective
-This project models the UK Gilt LDI liquidity crisis of 2022, demonstrating how a rapid rise in long-dated gilt yields translated into margin calls, forced deleveraging, and a funding liquidity spiral for leveraged pension strategies.
+This is a simulated project that models the UK Gilt LDI liquidity crisis of 2022, demonstrating how a rapid rise in long-dated gilt yields translated into margin calls, forced deleveraging, and a funding liquidity spiral for leveraged pension strategies.
 The analysis explicitly distinguishes market risk from funding liquidity risk and quantifies the stabilizing impact of the Bank of England’s temporary gilt purchase intervention.
 
 Process
+
+## Model Assumptions
+
+| Parameter          | Value    | Rationale                                                                                          |
+|---------------------|----------|------------------------------------------------------------------------------------------------------|
+| Duration            | 30 years | Reflects long-dated gilt exposure typical of LDI hedging instruments used to match long-term pension liabilities |
+| Leverage            | 8x       | Illustrative leverage ratio, chosen to demonstrate how modest capital outlay can create outsized exposure to yield moves — not fitted to any specific fund's actual position |
+| Margin threshold    | −3%      | Illustrative collateral trigger level, marking the point at which a leveraged position requires additional cash to be posted |
+
+Note:These parameters are illustrative, chosen to clearly demonstrate the mechanism (yield shock → collateral breach → margin call → forced selling → liquidity spiral), rather than fitted to actual historical fund-level data. Real LDI leverage ratios and collateral thresholds varied significantly across pension funds during the 2022 crisis.
 
 Baseline Market Regime:
 Long-dated gilt yields are stable at ~2.0%.
