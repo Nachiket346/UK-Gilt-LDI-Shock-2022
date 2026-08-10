@@ -9,7 +9,7 @@ Process
 | Parameter          | Value    | Rationale                                                                                          |
 |---------------------|----------|------------------------------------------------------------------------------------------------------|
 | Duration            | 30 years | Reflects long-dated gilt exposure typical of LDI hedging instruments used to match long-term pension liabilities |
-| Leverage            | 8x       | Illustrative leverage ratio, chosen to demonstrate how modest capital outlay can create outsized exposure to yield moves — not fitted to any specific fund's actual position |
+| Leverage            | 8x       | Illustrative leverage ratio, chosen to demonstrate how modest capital outlay can create outsized exposure to yield moves not fitted to any specific fund's actual position |
 | Margin threshold    | −3%      | Illustrative collateral trigger level, marking the point at which a leveraged position requires additional cash to be posted |
 
 Note:These parameters are illustrative, chosen to clearly demonstrate the mechanism (yield shock → collateral breach → margin call → forced selling → liquidity spiral), rather than fitted to actual historical fund-level data. Real LDI leverage ratios and collateral thresholds varied significantly across pension funds during the 2022 crisis.
