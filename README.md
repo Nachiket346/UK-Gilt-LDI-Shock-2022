@@ -4,7 +4,7 @@ The analysis explicitly distinguishes market risk from funding liquidity risk an
 
 Process
 
-## Model Assumptions
+Model Assumptions
 
 | Parameter          | Value    | Rationale                                                                                          |
 |---------------------|----------|------------------------------------------------------------------------------------------------------|
