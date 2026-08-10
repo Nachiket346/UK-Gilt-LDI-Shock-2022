@@ -1,4 +1,4 @@
-Objective
+Objective:
 This is a simulated project that models the UK Gilt LDI liquidity crisis of 2022, demonstrating how a rapid rise in long-dated gilt yields translated into margin calls, forced deleveraging, and a funding liquidity spiral for leveraged pension strategies.
 The analysis explicitly distinguishes market risk from funding liquidity risk and quantifies the stabilizing impact of the Bank of England’s temporary gilt purchase intervention.
 
@@ -78,6 +78,6 @@ Key Takeaways:
 The 2022 gilt episode was a funding liquidity crisis, not a solvency event.
 Leveraged LDI strategies failed due to insufficient cash buffers, not flawed hedging logic.
 VaR and Expected Shortfall cannot capture margin-driven liquidity spirals.
-Gilts remained tradable — but not liquid at margin-call speed.
+Gilts remained tradable  but not liquid at margin-call speed.
 Central bank intervention was required to break a self-reinforcing liquidity loop.
-Liquidity risk materializes through timing, thresholds, and feedback — not just price moves.
+Liquidity risk materializes through timing, thresholds, and feedback not just price moves.
